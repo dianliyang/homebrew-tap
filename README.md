@@ -3,6 +3,8 @@
 Install the native build for Apple silicon or Intel.
 
 ```sh
+brew tap dianliyang/tap
+brew trust --cask dianliyang/tap/athena
 brew install --cask dianliyang/tap/athena
 ```
 
