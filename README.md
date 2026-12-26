@@ -1,6 +1,6 @@
 # Athena for Mac
 
-Install the native build for Apple silicon or Intel.
+Install the native build for Apple silicon or Intel on macOS 13 Ventura or later.
 
 ```sh
 brew install --cask dianliyang/tap/athena
